@@ -7,14 +7,18 @@ layout: page
   <div class="col-md-8">
 
     {% include index/description.html %}
+    <a class="btn btn-outline-primary"
+   href="{{ '/about-collection.html' | relative_url }}">
+      Explore the collection context
+    </a>
     {% include index/carousel.html title="Sample Items" height="300" %}
   
   </div>
   <div class="col-md-4">  
 
-    {% include index/time.html %}
+    {% include index/featured-terms.html field="order" title="Top Orders" btn-color="primary" %}
 
-    {% include index/featured-terms.html field="subject" title="Top Subjects" btn-color="primary" %}
+    {% include index/featured-terms.html field="family" title="Top Families" btn-color="primary" %}
 
     {% include index/featured-terms.html field="location" title="Locations" btn-color="outline-secondary" %}
 
