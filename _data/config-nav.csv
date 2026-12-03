@@ -1,7 +1,11 @@
 display_name,stub,dropdown_parent
 Home,/
 Browse,/browse.html
-Subjects,/subjects.html
+Browse by,,
+Browse by Order,/browse-order.html,Browse by
+Browse by Family,/browse-family.html,Browse by
+Browse by Location,/browse-location.html,Browse by
+Browse by Origin,/browse-origin.html,Browse by
 Locations,/locations.html
 Map,/map.html
 Timeline,/timeline.html
