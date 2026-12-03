@@ -2,14 +2,14 @@ display_name,stub,dropdown_parent
 Home,/
 Browse,/browse.html
 Browse by,,
-Browse by Order,/browse-order.html,Browse by
-Browse by Family,/browse-family.html,Browse by
-Browse by Location,/browse-location.html,Browse by
-Browse by Origin,/browse-origin.html,Browse by
-Locations,/locations.html
+Order,/browse-order.html,Browse by
+Family,/browse-family.html,Browse by
+Location,/browse-location.html,Browse by
+Origin,/browse-origin.html,Browse by
 Map,/map.html
-Timeline,/timeline.html
-Data,/data.html
+Data,,
+Data,/data.html,Data
+Metadata Application Profile,/M-A-P.html,Data
 About,,
 About the Collection,/about-collection.html,About
 Contributors,/contributors.html,About
