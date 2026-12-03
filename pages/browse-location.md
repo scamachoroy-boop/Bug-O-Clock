@@ -9,4 +9,4 @@ permalink: /browse-location.html
 Use this word cloud visualization to browse terms and subjects.
 Word size is determined by frequency and all words link to a corresponding collection search.
 
-{% include feature/cloud.html fields="location" min=2 %}
+{% include feature/cloud.html fields="location" min=1 %}
