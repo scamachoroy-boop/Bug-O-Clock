@@ -20,7 +20,7 @@ source-code: https://github.com/CollectionBuilder/collectionbuilder-gh
 # SITE SETTINGS
 #
 # title of site appears in banner
-title: "Bug O'Clock test" 
+title: "Bug O'Clock" 
 # tagline, a short phrase that will appear throughout the site in the top banner
 tagline: A collection of insects from Southern Indiana
 # description appears in meta tags and other locations
@@ -34,7 +34,7 @@ author: Simon Camacho-Roy
 #
 # Set the metadata for your collection (the name of the csv file in your _data directory that describes the objects in your collection) 
 # Use the filename of your CSV **without** the ".csv" extension! E.g. _data/demo-metadata.csv --> "demo-metadata"
-metadata: test_metadata3
+metadata: test_metadata4
 
 ##########
 # Site/Organization Branding 
