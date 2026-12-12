@@ -17,7 +17,7 @@ Simon is a Master's student studying Library Science at Indiana University Bloom
 # Contributor
 ## Hanna Nyberg
 
-Hanna graduated from Indiana University Bloomington in 2024 with a B.S. in Environmental Science. She now works as a Naturalist at City of Bloomington Parks and Rec.
+Hanna graduated from Indiana University Bloomington in 2024 with a B.S. in Environmental Science. She now works as a naturalist and environmental educator at the City of Bloomington Parks and Recreation.
 
 {% include feature/image.html objectid="/assets/img/hanna.jpg" caption="Hanna insect collecting with Orca the Cat." width="50"%}
 
