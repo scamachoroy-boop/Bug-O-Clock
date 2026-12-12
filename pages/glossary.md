@@ -4,7 +4,7 @@ layout: page-narrow
 permalink: /glossary.html
 ---
 
-#Glossary
+# Glossary
 
 - Family: A narrower grouping of related insects within the entomological taxonomy.
 - Insect: An animal with no spine, a hard outer shell, three body sections and six legs.
