@@ -4,8 +4,6 @@ layout: page-narrow
 permalink: /about-collection.html
 ---
 
-{% include feature/jumbotron.html objectid="https://cdil.lib.uidaho.edu/images/palouse_sm.jpg" %}
-
 {% include feature/nav-menu.html sections="About the Collection;Insects & Our Ecosystem;Technical Information;Accessibility Statement;Rights Statement" %}
 
 # About the Collection
@@ -14,10 +12,10 @@ permalink: /about-collection.html
 <p>All images were captured by me, the creator of the site (Simon Camacho-Roy), This site does not include the entirety of Hanna's collection, but I tried to include the specimens that I thought were the most interesting. Especially small specimens proved to be too difficult for me to adequately photograph with the equipment that I had.</p>
 
 # Insects & Our Ecosystem
-
+<p>The purpose of this project is to </p>
 
 # Technical Information
-
+<p>Insects in this collection were digitally photographed using a combination of the Smithsonian's [USNM Entomology Digital Imaging Guidelines](https://naturalhistory.si.edu/research/entomology/collections-access) and the [FADGI Technical Guidelines for Digitizing Cultural Heritage Materials](https://www.digitizationguidelines.gov/guidelines/digitize-technical.html). The master files were captured at the FADGI 3 star level and can be found here. The display images were converted to JPEG for ease of use and in accordance with the limitations of CollectionBuilder.</p>
 
 # Accessibility Statement
 
