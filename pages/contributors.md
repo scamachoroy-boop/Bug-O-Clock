@@ -10,6 +10,7 @@ credits: true
 # Creator
 ## Simon Camacho-Roy
 
+{% include feature/image.html objectid="demo_001" caption="Simon at ..."%}
 
 # Contributor
 ## Hanna Nyberg
