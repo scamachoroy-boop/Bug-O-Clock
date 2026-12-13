@@ -10,6 +10,8 @@ permalink: /about-collection.html
 
 This site hosts a digital collection of pinned insects sourced from [Hanna Nyberg](https://scamachoroy-boop.github.io/Bug-O-Clock/contributors.html#hanna-nyberg)'s personal collection. The specimens were collected in Bloomington, Indiana and Madison, Indiana primarily in the Fall of 2023 serving as a small sample of the variety of insects found in Southern Indiana. Hanna was a massive help in this project, not only providing the collection itself, but lending her expertise in identifying the insects, which can be very difficult!
 
+{% include feature/image.html objectid="/assets/img/poly.jpg" caption="Hanna holding a Polyphemus Moth" width="50"%}
+
 All images were captured by me, the creator of the site ([Simon Camacho-Roy](https://scamachoroy-boop.github.io/Bug-O-Clock/contributors.html#simon-camacho-roy)), This site does not include the entirety of Hanna's collection, but I tried to include the specimens that I thought were the most interesting. Especially small specimens proved to be too difficult for me to adequately photograph with the equipment that I had.
 
 # Insects and Our Ecosystem
