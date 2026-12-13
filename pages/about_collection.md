@@ -46,7 +46,7 @@ Lastly, here is a poem by Althea Davis:
 
 # Technical Information
 
-Insects in this collection were digitally photographed using a combination of the Smithsonian's [USNM Entomology Digital Imaging Guidelines](https://naturalhistory.si.edu/research/entomology/collections-access) and the [FADGI Technical Guidelines for Digitizing Cultural Heritage Materials](https://www.digitizationguidelines.gov/guidelines/digitize-technical.html). The master files were captured at the FADGI 3 star level and can be found here. The display images were converted to JPEG for ease of use and in accordance with the limitations of CollectionBuilder.
+Insects in this collection were digitally photographed using a combination of the Smithsonian's [USNM Entomology Digital Imaging Guidelines](https://naturalhistory.si.edu/research/entomology/collections-access) and the [FADGI Technical Guidelines for Digitizing Cultural Heritage Materials](https://www.digitizationguidelines.gov/guidelines/digitize-technical.html). The master files were captured at the FADGI 3 star level and can be found [here](https://drive.google.com/drive/folders/1S0R0-iw6UgGMACM66_7hmSZu53EqsEjZ?usp=sharing). The display images were converted to JPEG for ease of use and in accordance with the limitations of CollectionBuilder.
 
 # Rights Statement
 
